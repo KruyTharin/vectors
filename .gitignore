@@ -1,0 +1,16 @@
+# Python compiled files (the ones we talked about!)
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Secret environment variables (good practice)
+.env
