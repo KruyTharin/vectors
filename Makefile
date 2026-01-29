@@ -32,8 +32,8 @@ freeze:
 	$(PIP) freeze > requirements.txt
 
 dev:
-	@echo "Starting FastAPI development server on port 8001..."
-	$(PYTHON) -m uvicorn app.main:app --reload --port 8001
+	@echo "Starting FastAPI development server on port 8001 (SSL Bypass Active)..."
+	PYTHONHTTPSVERIFY=0 CURL_CA_BUNDLE="" HTTPX_VERIFY=0 SSL_CERT_FILE="" $(PYTHON) -m uvicorn app.main:app --reload --port 8001
 
 clean:
 	@echo "Cleaning up..."
